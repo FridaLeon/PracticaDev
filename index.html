@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Styles - Oficial</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            position: relative;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('./Docs/Harry-Styles.jpg') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        main {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .sections-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .section-card p {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+
+            header p {
+                font-size: 1.2rem;
+            }
+
+            .sections-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌟 Harry Styles 🌟</h1>
+        <p>Descubre más sobre Harry Styles</p>
+    </header>
+
+    <main>
+        <div class="sections-container">
+            <div class="section-card">
+                <div class="icon">🎵</div>
+                <h2>Oficial Web</h2>
+                <p>Visita el sitio web oficial de Harry Styles para conocer sus productos, eventos y contenido exclusivo.</p>
+                <a href="https://www.hstyles.co.uk/" target="_blank" class="btn">Ir al Sitio Web</a>
+            </div>
+
+            <div class="section-card">
+                <div class="icon">▶️</div>
+                <h2>YouTube</h2>
+                <p>Suscríbete al canal de YouTube de Harry Styles para ver videoclips, covers y contenido exclusivo.</p>
+                <a href="https://www.youtube.com/harrystyles" target="_blank" class="btn">Ver Canal</a>
+            </div>
+
+            <div class="section-card">
+                <div class="icon">🎤</div>
+                <h2>Redes Sociales</h2>
+                <p>Síguelo en Instagram, Twitter y TikTok para las últimas actualizaciones y contenido exclusivo.</p>
+                <a href="https://www.instagram.com/harrystyles" target="_blank" class="btn">Seguir en Redes</a>
+            </div>
+
+            <div class="section-card">
+                <div class="icon">🎸</div>
+                <h2>Spotify</h2>
+                <p>Escucha toda la música de Harry Styles en Spotify y descubre sus canciones favoritas.</p>
+                <a href="https://open.spotify.com/intl-es/album/0pLJCdOvfghIEinnPXIqIx" target="_blank" class="btn">Escuchar en Spotify</a>
+            </div>
+
+            <div class="section-card">
+                <div class="icon">🎬</div>
+                <h2>Películas</h2>
+                <p>Explora las películas en las que ha actuado, incluyendo Dunkirk y Don't Worry Darling.</p>
+                <a href="https://www.sensacine.com/actores/actor-649538/filmografia/" target="_blank" class="btn">Ver Películas</a>
+            </div>
+
+            <div class="section-card">
+                <div class="icon">🎟️</div>
+                <h2>Conciertos</h2>
+                <p>Mantente al tanto de sus próximas fechas de gira y compra entradas.</p>
+                <a href="https://www.ticketmaster.com.mx/search?q=harry+styles" target="_blank" class="btn">Ver Conciertos</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Harry Styles - Fan Page</p>
+        <p>Diseñado con ❤️ para los fans de Harry Styles</p>
+        <p>Torrecilla León Frida Monserrat</p>
+    </footer>
+</body>
+</html>
